@@ -1,1 +1,1 @@
-a
+[[images/simple-cave-1.jpg]]
