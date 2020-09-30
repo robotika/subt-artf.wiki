@@ -4,3 +4,5 @@ Svět ozavřených okruhů. Od vchodu je rovnou možné jet vlevo a vpravo. Obsa
 
 Artefakty: 4x batoh, 4x figurína, 4x telefon
 
+[[images/simple-cave-2.jpg]]
+
